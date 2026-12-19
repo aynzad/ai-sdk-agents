@@ -17,7 +17,7 @@
     "@astrojs/starlight-tailwind": "latest",
     "@tailwindcss/vite": "latest",
     "ai-sdk-agents": "workspace:*",
-    "astro": "^6.0.4",
+    "astro": "^7.4.7",
     "starlight-llms-txt": "latest",
     "starlight-typedoc": "latest",
     "typedoc": "latest",

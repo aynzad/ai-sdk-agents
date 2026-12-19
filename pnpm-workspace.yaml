@@ -8,3 +8,13 @@ ignoredBuiltDependencies:
 
 onlyBuiltDependencies:
   - esbuild
+
+# Security fixes for transitive packages whose parents still ask for a vulnerable
+# range. Drop each line once its parent allows the patched version.
+overrides:
+  "@ai-sdk/provider-utils@4": ^4.0.33
+  "@microsoft/api-extractor>semver": ^7.8.6
+  "@rushstack/node-core-library>semver": ^7.8.6
+  "express@4>qs": ^6.16.1
+  # tinypool 2 officially needs Node 20; the test suite also passes with it on Node 18.
+  "vitest@3>tinypool": ^2.1.2
